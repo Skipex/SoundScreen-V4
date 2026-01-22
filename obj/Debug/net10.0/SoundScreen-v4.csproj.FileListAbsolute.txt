@@ -1,0 +1,14 @@
+/home/coelho/dotnet/SoundScreen/bin/Debug/net10.0/SoundScreen-v4
+/home/coelho/dotnet/SoundScreen/bin/Debug/net10.0/SoundScreen-v4.deps.json
+/home/coelho/dotnet/SoundScreen/bin/Debug/net10.0/SoundScreen-v4.runtimeconfig.json
+/home/coelho/dotnet/SoundScreen/bin/Debug/net10.0/SoundScreen-v4.dll
+/home/coelho/dotnet/SoundScreen/bin/Debug/net10.0/SoundScreen-v4.pdb
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.GeneratedMSBuildEditorConfig.editorconfig
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.AssemblyInfoInputs.cache
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.AssemblyInfo.cs
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.csproj.CoreCompileInputs.cache
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.dll
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/refint/SoundScreen-v4.dll
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.pdb
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/SoundScreen-v4.genruntimeconfig.cache
+/home/coelho/dotnet/SoundScreen/obj/Debug/net10.0/ref/SoundScreen-v4.dll
