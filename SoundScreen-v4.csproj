@@ -8,4 +8,11 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <!-- Adicione este bloco abaixo -->
+  <ItemGroup>
+    <Reference Include="ReporterGenerator">
+      <HintPath>lib\ReporterGenerator.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
 </Project>
